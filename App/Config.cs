@@ -54,6 +54,11 @@ public static partial class Config
         [ConfigItem<int>("HintClearRubbish", 0)] public partial int CleanJunkFile { get; set; }
 
         /// <summary>
+        /// 购买正版提示。
+        /// </summary>
+        [ConfigItem<bool>("HintBuy", false)] public partial bool BuyGame { get; set; }
+
+        /// <summary>
         /// Mod 更新提示。
         /// </summary>
         [ConfigItem<bool>("HintUpdateMod", false)] public partial bool UpdateMod { get; set; }
